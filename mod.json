@@ -1,0 +1,13 @@
+﻿{
+  "schemaVersion": 3,
+  "id": "fusion-coop-radmin",
+  "name": "Fusion Coop (Radmin VPN)",
+  "version": "1.1.0",
+  "author": "mimi",
+  "description": "English Radmin VPN Co-op mod for PVZHE 0.34.0: main-menu shortcut, automatic Radmin VPN IP (26.x.x.x) detection, recent friends list, low-latency ENet packet flush, live RTT/packet-loss readout, and in-game co-op chat.",
+  "playInstructions": "1. Both players join the same Radmin VPN network and install the exact same FusionCoopRadmin.pmod.\n2. Host clicks 'Co-op (Radmin) [F8]' -> 'Host Room' (your Radmin IP is copied automatically).\n3. Friend clicks 'Co-op (Radmin) [F8]' -> 'Paste' -> 'Join'.\n4. Host clicks 'Select Level' and starts any level — both players load in together.\n5. Shortcuts: F8 opens/closes the Co-op window, F9 toggles the in-game chat.",
+  "runtimeAssembly": "Runtime/ModAssembly.dll",
+  "runtimeEntryType": "FusionCoopRadmin.FusionCoopEntry",
+  "runtimeApiVersion": 3,
+  "runtimeAssemblyPolicy": "required"
+}
